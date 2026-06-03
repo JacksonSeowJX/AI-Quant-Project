@@ -1,0 +1,15 @@
+# Data files
+*.csv
+*.csv.zip
+FBDQA2021A_MMP_Challenge/data/
+
+# Model files
+*.pkl
+
+# Python ignores
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+venv/
+env/
