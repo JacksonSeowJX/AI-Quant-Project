@@ -5,6 +5,15 @@ FBDQA2021A_MMP_Challenge/data/
 
 # Model files
 *.pkl
+*.joblib
+*.model
+
+# Generated archives / submissions
+*.zip
+
+# Experiment outputs
+XGB_Optimise/**/outputs/
+XGB_Optimise/submissions/
 
 # Python ignores
 __pycache__/
@@ -13,3 +22,9 @@ __pycache__/
 .pytest_cache/
 venv/
 env/
+
+# OS / editor temp files
+.DS_Store
+**/.DS_Store
+~$*.ppt
+~$*.pptx
